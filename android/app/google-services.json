@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391933888432",
+    "project_id": "mis-lab-6c934",
+    "storage_bucket": "mis-lab-6c934.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391933888432:android:a60eba514d64993e917875",
+        "android_client_info": {
+          "package_name": "com.example.mis_lab_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "..."
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

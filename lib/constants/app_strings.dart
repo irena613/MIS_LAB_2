@@ -19,6 +19,17 @@ class AppStrings {
   static const String instructionsTitle = 'Instructions:';
   static const String openYouTubeVideo = 'Open YouTube video';
 
+  // Favorites
+  static const String favoritesTitle = 'Favorite Recipes';
+  static const String noFavorites = 'No favorite recipes yet';
+  static const String addFavoritesHint = 'Tap the heart icon on any recipe to add it to favorites';
+
+  // Notifications
+  static const String notificationTitle = 'Recipe of the Day';
+  static const String notificationBody = 'Check out today\'s random recipe!';
+  static const String notificationChannelName = 'Recipe Reminders';
+  static const String notificationChannelDescription = 'Daily recipe reminders';
+
   // Errors
   static const String errorLoading = 'Error loading';
   static const String error = 'Error';

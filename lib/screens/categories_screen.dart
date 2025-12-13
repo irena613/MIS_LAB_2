@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/category.dart';
 import '../services/meal_api_service.dart';
+import '../services/notification_service.dart';
 import '../widgets/category_card.dart';
 import '../constants/app_colors.dart';
 import '../constants/app_strings.dart';
@@ -123,6 +124,13 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
       appBar: AppBar(
         title: const Text(AppStrings.categoriesTitle),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.favorite),
+            tooltip: AppStrings.favoritesTitle,
+            onPressed: () {
+              Navigator.pushNamed(context, '/favorites');
+            },
+          ),
           IconButton(
             icon: const Icon(Icons.shuffle),
             tooltip: AppStrings.randomRecipeTooltip,
