@@ -43,7 +43,6 @@ class DefaultFirebaseOptions {
     projectId: 'mis-lab-6c934',
     storageBucket: 'mis-lab-6c934.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'YOUR_API_KEY',
     appId: 'YOUR_APP_ID',
